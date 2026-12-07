@@ -181,7 +181,7 @@ main{ flex:1; min-width:0; }
 table{ width:100%; border-collapse:collapse; margin:1rem 0 2rem; font-size:.92rem; }
 th{ text-align:left; font-family:var(--mono); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-soft); border-bottom:1px solid var(--ink); padding:.5rem .6rem; }
 td{ border-bottom:1px solid var(--line); padding:.6rem .6rem; vertical-align:top; }
-td.yr{ font-family:var(--mono); color:var(--teal-deep); white-space:nowrap; }
+td.yr, span.yr{ font-family:var(--mono); color:var(--teal-deep); white-space:nowrap; }
 @media (max-width:700px){ table{ display:block; overflow-x:auto; } }
 
 /* supervision list */
@@ -263,6 +263,7 @@ footer.page-foot{ margin-top:3rem; padding-top:1.4rem; border-top:1px solid var(
 }
 .race-tag.t-im{ border-color:var(--amber); color:#8a5512; }
 .race-tag.t-half{ border-color:var(--teal); color:var(--teal-deep); }
+.race-tag.t-ow{ border-color:#3b82c4; color:#1f5a91; }
 .injury{ font-family:var(--mono); font-size:.8rem; color:var(--ink-soft); margin:.8rem 0 0; }
 .sport-note{ font-size:.85rem; margin-top:2rem; }
 .sport-table{ table-layout:fixed; }

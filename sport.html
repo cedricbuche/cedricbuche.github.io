@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sport — Cédric Buche</title>
-<link rel="stylesheet" href="assets/style.css?v=20261127">
+<link rel="stylesheet" href="assets/style.css?v=20261208">
 </head>
 <body>
 <div class="topbar">
@@ -19,7 +19,7 @@
     <div class="wrap">
       <p class="eyebrow">Extra · off the clock</p>
       <h1>Sport</h1>
-      <p>Outside the lab, I race triathlon — from sprint distance to full Ironman — plus some running and duathlon. Below are my race results since 2004.</p>
+      <p>Outside the lab, I race triathlon — from sprint distance to full Ironman — plus some running and duathlon. Since moving to Adelaide, I mostly swim: Masters pool meets and open-water marathon swims up to 10&nbsp;km. Below are my race results since 2004.</p>
 
       <div class="stat-grid">
         <div class="stat"><span class="stat-val">3</span><span class="stat-lbl">Ironman finishes</span></div>
@@ -43,6 +43,25 @@
         </tbody>
       </table>
 
+      <h2>Swimming <span style="font-weight:400;">(since 2023)</span></h2>
+      <div class="stat-grid">
+        <div class="stat"><span class="stat-val">2</span><span class="stat-lbl">10 km open-water swims</span></div>
+        <div class="stat"><span class="stat-val">3h04</span><span class="stat-lbl">10 km open water · SA State Champs 2024</span></div>
+        <div class="stat"><span class="stat-val">23'25</span><span class="stat-lbl">1500 m freestyle · 25 m pool · 2024</span></div>
+        <div class="stat"><span class="stat-val">1'15</span><span class="stat-lbl">100 m freestyle · 25 m pool · 2025</span></div>
+      </div>
+      <table>
+        <thead><tr><th>Freestyle</th><th>25 m pool</th><th>50 m pool</th></tr></thead>
+        <tbody>
+          <tr><td>50 m</td><td>—</td><td><span class="yr">34.19</span> · 2023</td></tr>
+          <tr><td>100 m</td><td><span class="yr">1'15.78</span> · 2025</td><td><span class="yr">1'16.96</span> · 2024</td></tr>
+          <tr><td>200 m</td><td><span class="yr">2'46.75</span> · 2025</td><td><span class="yr">2'54.03</span> · 2023</td></tr>
+          <tr><td>400 m</td><td><span class="yr">5'42.55</span> · 2024</td><td><span class="yr">6'08.02</span> · 2024</td></tr>
+          <tr><td>1500 m</td><td><span class="yr">23'25.45</span> · 2024</td><td><span class="yr">25'06.47</span> · 2023</td></tr>
+        </tbody>
+      </table>
+      <p class="sport-note" style="margin-top:.6rem;">Pool personal bests at Masters Swimming South Australia meets (verified times). Open-water races are listed below.</p>
+
       <h2>All results</h2>
       <div class="sport-filters" role="group" aria-label="Filter by race type">
         <button class="active" data-cat="all">All</button>
@@ -51,6 +70,7 @@
         <button data-cat="olympic">Olympic</button>
         <button data-cat="sprint">Sprint</button>
         <button data-cat="du">Duathlon</button>
+        <button data-cat="ow">Open-water swimming</button>
         <button data-cat="run">Running &amp; tests</button>
       </div>
 
@@ -64,6 +84,11 @@
 <script>
 // [year, place, race, category, ranking, time, note]
 var RACES = [
+  [2026,"Australia 🇦🇺","10 km open-water swim","ow","—","3h09"],
+  [2026,"South Australia 🇦🇺","7.5 km open-water swim · SA State Champs","ow","—","2h20'39"],
+  [2026,"South Australia 🇦🇺","5 km open-water swim · SA State Champs","ow","—","1h31'37"],
+  [2024,"South Australia 🇦🇺","10 km open-water swim · SA State Champs","ow","—","3h04'18"],
+  [2023,"South Australia 🇦🇺","5 km open-water swim · SA State Champs","ow","—","1h33'08"],
   [2018,"Lacanau","Half-Ironman (1.9/81/22)","half","247/678","4h56'11"],
   [2017,"Vichy","Ironman (3.8/180/42)","im","439/1221","11h46'26"],
   [2017,"Plouescat","Sprint triathlon","sprint","70/300","1h11'55"],
@@ -151,7 +176,7 @@ var RACES = [
 // Years with an injury break shown after their results
 var INJURY = { 2016: "Injury break between the 2015 and 2016 seasons", 2013: "Injury — no races this year" };
 
-var LABEL = { im:"Ironman", half:"Half / LD", olympic:"Olympic", sprint:"Sprint", du:"Duathlon", run:"Run / test" };
+var LABEL = { im:"Ironman", half:"Half / LD", olympic:"Olympic", sprint:"Sprint", du:"Duathlon", run:"Run / test", ow:"Open water" };
 
 function render(cat){
   var box = document.getElementById('results');
