@@ -239,6 +239,9 @@ footer.page-foot{ margin-top:3rem; padding-top:1.4rem; border-top:1px solid var(
 /* ---------- sport (extra) ---------- */
 .stat-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; margin:1.6rem 0 .5rem; }
 @media (max-width:700px){ .stat-grid{ grid-template-columns:1fr 1fr; } }
+.stat-grid.five{ grid-template-columns:repeat(5,1fr); }
+@media (max-width:900px){ .stat-grid.five{ grid-template-columns:repeat(3,1fr); } }
+@media (max-width:700px){ .stat-grid.five{ grid-template-columns:1fr 1fr; } }
 .stat{ border:1px solid var(--line); border-radius:var(--radius); padding:1rem 1.1rem; background:rgba(255,255,255,.4); }
 .stat-val{ display:block; font-family:var(--display); font-weight:700; font-size:1.7rem; color:var(--teal-deep); line-height:1.1; }
 .stat-lbl{ display:block; font-family:var(--mono); font-size:.7rem; color:var(--ink-soft); margin-top:.35rem; }
