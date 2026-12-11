@@ -190,6 +190,10 @@ td.yr, span.yr{ font-family:var(--mono); color:var(--teal-deep); white-space:now
 .sup-group .who{ font-weight:600; }
 .sup-group .what{ color:var(--ink-soft); font-style:italic; }
 .sup-group .with{ color:var(--ink-soft); font-size:.85rem; }
+.sup-group:has(.sup-yr){ display:grid; grid-template-columns:6.5rem 1fr; gap:1rem; margin-bottom:0; padding:.7rem 0; }
+.sup-yr{ font-family:var(--mono); font-size:.8rem; color:var(--teal-deep); white-space:nowrap; padding-top:.15rem; }
+.sup-tag{ display:inline-block; font-family:var(--mono); font-size:.64rem; padding:.05rem .4rem; margin-left:.3rem; border:1px solid var(--teal); border-radius:2px; color:var(--teal-deep); vertical-align:1px; }
+@media (max-width:700px){ .sup-group:has(.sup-yr){ grid-template-columns:1fr; gap:.2rem; } }
 
 /* contact */
 .contact-card{ display:flex; gap:1.6rem; align-items:center; flex-wrap:wrap; }
