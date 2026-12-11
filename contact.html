@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Cédric Buche</title>
-<link rel="stylesheet" href="assets/style.css?v=20261211d">
+<link rel="stylesheet" href="assets/style.css?v=20261211e">
 </head>
 <body>
 <div class="topbar">
@@ -18,23 +18,51 @@
 <main>
   <div class="wrap">
     <p class="eyebrow">Contact</p>
-    <h1>Contact</h1>
+    <h1>Get in touch</h1>
 
-    <div class="contact-card">
-      <img class="contact-photo" src="assets/img/buche_pepper.png" alt="Cédric Buche with a Pepper robot">
-      <div>
-        <p style="margin-bottom:.3rem;"><strong>Email:</strong> cedric.buche (at) imt-atlantique.fr</p>
-        <p style="margin-bottom:.8rem;"><strong>Affiliation:</strong> IRL CNRS CROSSING, Adelaide, Australia · IMT Atlantique, France</p>
-        <p>
-          <a class="btn" href="https://www.linkedin.com/in/cedric-buche">LinkedIn ↗</a>
-          <a class="btn" href="https://scholar.google.com/citations?user=yNTv2kwAAAAJ">Google Scholar ↗</a>
-          <a class="btn" href="https://crossing.cnrs.fr/">IRL CROSSING ↗</a>
-        </p>
+    <div class="contact-hero">
+      <figure class="contact-figure">
+        <img src="assets/img/buche_pepper.png" alt="Cédric Buche with a Pepper robot">
+        <figcaption>With Pepper, RoboBreizh team</figcaption>
+      </figure>
+      <div class="contact-info">
+        <p class="contact-role">Professor at IMT Atlantique · Director of the IRL CNRS CROSSING</p>
+        <ul class="contact-list">
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span><div><span class="cl">Email</span><a id="mail" href="#">cedric.buche (at) imt-atlantique.fr</a></div></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><span class="cl">Based in</span>IRL CNRS CROSSING, Adelaide, South Australia</div></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg></span><div><span class="cl">Home institution</span>IMT Atlantique, Brest, France</div></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><span class="cl">Local time in Adelaide</span><span id="adl-time">—</span></div></li>
+        </ul>
+        <a class="btn btn-solid" id="mail-btn" href="#">Send an email</a>
       </div>
+    </div>
+
+    <h2>Online</h2>
+    <div class="link-grid">
+      <a class="link-card" href="https://scholar.google.com/citations?user=yNTv2kwAAAAJ"><span class="lc-title">Google Scholar <span class="lc-arrow">↗</span></span><span class="lc-sub">Publications &amp; citations</span></a>
+      <a class="link-card" href="https://www.linkedin.com/in/cedric-buche"><span class="lc-title">LinkedIn <span class="lc-arrow">↗</span></span><span class="lc-sub">Professional profile</span></a>
+      <a class="link-card" href="https://crossing.cnrs.fr/"><span class="lc-title">IRL CROSSING <span class="lc-arrow">↗</span></span><span class="lc-sub">French–Australian lab, Adelaide</span></a>
+      <a class="link-card" href="https://github.com/IRL-Crossing-CNRS"><span class="lc-title">CROSSING on GitHub <span class="lc-arrow">↗</span></span><span class="lc-sub">Lab software</span></a>
+      <a class="link-card" href="https://github.com/naval-group/LOTUSim"><span class="lc-title">LOTUSim <span class="lc-arrow">↗</span></span><span class="lc-sub">Open-source maritime simulator</span></a>
+      <a class="link-card" href="https://github.com/RoboBreizh-RoboCup-Home/"><span class="lc-title">RoboBreizh <span class="lc-arrow">↗</span></span><span class="lc-sub">RoboCup@Home team</span></a>
+    </div>
+
+    <div class="note-box">
+      <strong>Students.</strong> If you are interested in a PhD, a postdoc or an MSc internship at CROSSING (human–autonomy teaming, interactive robotics, simulation), send me a CV and a few lines about your interests.
     </div>
   </div>
 </main>
 </div>
-<script src="assets/main.js?v=20261211d"></script>
+<script>
+(function(){
+  var m=["cedric.buche","imt-atlantique.fr"].join("@");
+  ["mail","mail-btn"].forEach(function(id){var e=document.getElementById(id);e.href="mailto:"+m;});
+  document.getElementById("mail").textContent=m;
+  var t=document.getElementById("adl-time");
+  function tick(){try{t.textContent=new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Adelaide",weekday:"short",hour:"2-digit",minute:"2-digit",timeZoneName:"short"}).format(new Date());}catch(e){}}
+  tick(); setInterval(tick,30000);
+})();
+</script>
+<script src="assets/main.js?v=20261211e"></script>
 </body>
 </html>
