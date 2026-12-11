@@ -282,3 +282,11 @@ footer.page-foot{ margin-top:3rem; padding-top:1.4rem; border-top:1px solid var(
 .plain-list{ list-style:none; padding:0; margin:.4rem 0 0; }
 .plain-list li{ padding:.55rem 0; border-bottom:1px solid var(--line); font-size:.92rem; color:var(--ink-soft); }
 .plain-list li strong{ color:var(--ink); font-weight:600; }
+.flag{ width:20px; height:15px; object-fit:cover; vertical-align:-2px; margin-right:.45rem; border-radius:2px; box-shadow:0 0 0 1px var(--line); }
+.collab-map{ position:relative; margin:1.8rem 0 .5rem; }
+.collab-map svg{ width:100%; height:auto; display:block; }
+.collab-map figcaption{ font-family:var(--mono); font-size:.72rem; color:var(--ink-soft); margin-top:.5rem; display:flex; align-items:center; gap:.4rem; flex-wrap:wrap; }
+.collab-map .dot{ display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--teal-deep); border:1.5px solid #fff; box-shadow:0 0 0 1px var(--line); }
+.collab-map .dot.hub{ background:var(--amber); margin-left:0; }
+.collab-map .dot:not(.hub){ margin-left:.8rem; }
+.map-tip{ position:absolute; max-width:220px; background:var(--ink); color:var(--paper); font-size:.78rem; line-height:1.4; padding:.45rem .6rem; border-radius:var(--radius); pointer-events:none; z-index:5; }
