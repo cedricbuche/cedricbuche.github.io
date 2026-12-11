@@ -55,9 +55,8 @@
 </div>
 <script>
 (function(){
-  var m=["cedric.buche","imt-atlantique.fr"].join("@");
+  var m=["cedric.buche","imt-atlantique.fr"].join(String.fromCharCode(64));
   ["mail","mail-btn"].forEach(function(id){var e=document.getElementById(id);e.href="mailto:"+m;});
-  document.getElementById("mail").textContent=m;
   var t=document.getElementById("adl-time");
   function tick(){try{t.textContent=new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Adelaide",weekday:"short",hour:"2-digit",minute:"2-digit",timeZoneName:"short"}).format(new Date());}catch(e){}}
   tick(); setInterval(tick,30000);
