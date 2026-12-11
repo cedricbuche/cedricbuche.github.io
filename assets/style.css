@@ -279,3 +279,6 @@ footer.page-foot{ margin-top:3rem; padding-top:1.4rem; border-top:1px solid var(
 .sport-table th:nth-child(4){ width:13%; }
 @media (max-width:700px){ .sport-table{ table-layout:auto; } }
 .hero .lede{ font-size:1.08rem; line-height:1.6; color:var(--ink-soft); max-width:46rem; margin:.4rem 0 1rem; }
+.plain-list{ list-style:none; padding:0; margin:.4rem 0 0; }
+.plain-list li{ padding:.55rem 0; border-bottom:1px solid var(--line); font-size:.92rem; color:var(--ink-soft); }
+.plain-list li strong{ color:var(--ink); font-weight:600; }
