@@ -96,7 +96,7 @@ main{ flex:1; min-width:0; }
 
 @media (max-width: 860px){
   .shell{ flex-direction:column; }
-  .nav{ width:100%; height:auto; position:relative; border-right:none; border-bottom:1px solid var(--line); padding:1rem 1.4rem; display:none; }
+  .nav{ width:100%; height:auto; max-height:calc(100vh - 62px); max-height:calc(100dvh - 62px); position:fixed; top:62px; left:0; z-index:4; background:var(--paper); border-right:none; border-bottom:1px solid var(--line); padding:1rem 1.4rem; display:none; }
   .nav.open{ display:block; }
   .topbar{
     display:flex; justify-content:space-between; align-items:center;
